@@ -1,6 +1,6 @@
 [package]
 name = "koposu"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 rust-version = "1.95.0"
 description = "A kopuz plugin that plays your osu!lazer and osu!stable song libraries."

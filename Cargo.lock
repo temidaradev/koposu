@@ -197,15 +197,15 @@ checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 
 [[package]]
 name = "koposu"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "kopuz-plugin-sdk",
 ]
 
 [[package]]
 name = "kopuz-plugin-sdk"
-version = "0.68.0"
-source = "git+https://github.com/Kopuz-org/kopuz?branch=master#fc43fe2e78b2013ecf30e1f462811c8cc533d834"
+version = "1.2.0"
+source = "git+https://github.com/Kopuz-org/kopuz?branch=master#f63ac6d8c49e1470587c5f913ca9b0e055b4a14b"
 dependencies = [
  "base64",
  "serde",

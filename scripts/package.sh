@@ -31,7 +31,7 @@ cat <<JSON
   "id": "koposu",
   "name": "koposu",
   "version": "$version",
-  "api": "0.1",
+  "api": "0.2",
   "description": "Your osu!lazer and osu!stable song libraries, played from the folders they are in.",
   "author": "temidaradev",
   "homepage": "https://github.com/temidaradev/koposu",
